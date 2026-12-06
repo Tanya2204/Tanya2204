@@ -30,7 +30,7 @@
 | [**Data-Science-Projects-**](https://github.com/Tanya2204/Data-Science-Projects-) | Collection of data science projects |
 | [**DS**](https://github.com/Tanya2204/DS) | Spotify data analysis |
 | [**MY-Projects**](https://github.com/Tanya2204/MY-Projects) | Personal notebooks and experiments |
-| **Sales Dashboard** | Interactive dashboard to explore sales performance (coming soon) |
+| [**Sales Dashboard**](https://github.com/Tanya2204/sales-dashboard) | Interactive Streamlit dashboard for exploring sales (synthetic sample data) |
 | [**Coding Ninjas DS / DA / ML**](https://github.com/Tanya2204/CODING-NINJAS-DATA-SCIENCE-DATA-ANALYTICS-MACHINE-LEARNING) | Course solutions and classroom notebooks (fork) |
 
 ## 🎯 Currently aiming for
